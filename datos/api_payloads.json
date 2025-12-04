@@ -1,0 +1,10 @@
+{
+    "create_user": {
+        "name": "Nicolas",
+        "job": "QA Automation"
+    },
+    "update_user": {
+        "name": "Nico Updated",
+        "job": "Senior QA"
+    }
+}
